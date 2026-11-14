@@ -1,17 +1,39 @@
 <!DOCTYPE html>
 <html>
   <head>
+  	<style>
+    .container{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3px;
+    background-color: dodgerblue;
+    padding: 5px;
+    
+    }
+  
+    .container div{
+    background-color: white;
+    padding: 15px;
+    border: 3px;
+    margin: 15px;
+    border-color: black;
+    border-style:solid;
+    }
+    
+  	</style>
     <title>Hello, World!</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <div class="container">
-      <div></div>
-      <div></div>
-      <div></div>
+      <div>hello</div>
+      <div>hello</div>
+      <div>hello</div>
+     
     </div>
       <h1 class="title">Hello World!</h1>
       <p id="currentTime"></p>
       <script src="script.js"></script>
   </body>
 </html>
+
