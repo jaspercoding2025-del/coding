@@ -24,19 +24,28 @@ body {
 display:grid;
 grid-template-columns: 1fr 1fr;
 gap: 1px;
-background-color: red;
+background-color: white;
 
 .container div{
 background-color: yellow;
 
 
 
-
 }
 
+.classbtn{
+ 
+ background-color:blue;
+ cursor:pointer;
+ color:white;
 
 
-
+}
+.classbtn a{
+ cursor:pointer;
+ color:white;
+ text-decoration:none;
+}
 </style>
 </head>
 <body style="background-color:white;">
@@ -51,10 +60,19 @@ background-color: yellow;
 <h3>Grade checker</h3>
 
 <div class="container">
-<div> english</div>
-<div> math </div>
-<div> science </div>
-<div> history </div>
+<div> 
+<button class="classbtn"><a href="https://www.google.com/" target="_blank">english</a></button>
+
+</div>
+<div> 
+<button class="classbtn"><a href="https://www.google.com/" target="_blank">math</a></button> 
+</div>
+<div> 
+<button class="classbtn"><a href="https://www.google.com/" target="_blank">science</a></button> 
+</div>
+<div> 
+<button class="classbtn"><a href="https://www.google.com/" target="_blank">history</a></button> 
+</div>
 </div>
 
 
