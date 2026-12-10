@@ -51,7 +51,7 @@ background-color: yellow;
 <body style="background-color:white;">
 
 <div class="navbar">
-  <a href="https://www.google.com/">Home</a>
+  <a href="https://www.google.com/" target="_blank">Home</a>
 
   
   
