@@ -35,7 +35,7 @@ background-color: yellow;
 
 .classbtn{
  
- background-color:blue;
+ background-color:black;
  cursor:pointer;
  color:white;
 
@@ -51,7 +51,7 @@ background-color: yellow;
 <body style="background-color:white;">
 
 <div class="navbar">
-  <a href="#home">Home</a>
+  <a href="https://www.google.com/">Home</a>
 
   
   
